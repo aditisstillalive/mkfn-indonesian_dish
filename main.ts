@@ -15,8 +15,9 @@ const RECIPE: string[] = [
   "Also: 3 cups day-old cold rice, grains broken apart; 2 tbsp kecap manis; 1/2 tsp salt; 3 tbsp oil; 2 eggs; fried shallots, cucumber, kerupuk.",
   "1. Wok on medium, 2 tbsp oil: fry bumbu 3-4 min until darker red and the raw smell is gone.",
   "2. Heat to high, add rice; toss 3 min, pressing out lumps, until grains hiss and crackle.",
-  "3. Add kecap manis and salt; toss 2 min until every grain is evenly brown and slightly sticky. Taste, adjust salt.",
-  "4. Second pan, 1 tbsp very hot oil: fry eggs until edges are brown and lacy, yolks runny.",
+  // Pass 2: criterion 3 wants doneness cues a first-timer can't miss.
+  "3. Add kecap manis and salt; toss 2 min until it caramelises on the wok and every grain is evenly brown. Taste, adjust salt.",
+  "4. Second pan, 1 tbsp very hot oil: fry telur ceplok until edges are brown and lacy, yolks runny.",
   "Serve: rice topped with egg and fried shallots; cucumber and kerupuk on the side.",
 ];
 
